@@ -1,0 +1,24 @@
+/* index.css */
+
+/* Reset (margin/padding olib tashlash) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Asosiy font va background */
+body {
+  font-family: "Inter", Arial, sans-serif;
+  background-color: #f5f7fa;
+  color: #111827;
+  line-height: 1.5;
+}
+
+/* Root element 100% bo‘lsin */
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
